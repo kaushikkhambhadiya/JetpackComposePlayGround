@@ -36,6 +36,7 @@ class MainActivity : ComponentActivity() {
             CircularProgressBar(percentage = 0.8f, number = 100)
             println("Change 4")
             println("This line will be changed")
+            println("Hello From your Friend")
         }
     }
 }
