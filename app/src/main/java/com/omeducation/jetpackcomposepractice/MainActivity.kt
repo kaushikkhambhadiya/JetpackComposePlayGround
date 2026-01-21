@@ -35,6 +35,7 @@ class MainActivity : ComponentActivity() {
             val viewModel = hiltViewModel<MyViewModel>()
             CircularProgressBar(percentage = 0.8f, number = 100)
             println("Change 2")
+            println("This line will be changed")
         }
     }
 }
